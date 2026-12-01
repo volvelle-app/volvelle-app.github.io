@@ -9,3 +9,4 @@ h1{font-size:34px;letter-spacing:-.02em;line-height:1.15;margin:36px 0 6px}h2{fo
 li{margin:8px 0}hr{border:0;border-top:1px solid var(--line);margin:56px 0 0}
 .lang{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:48px}
 .brand{display:inline-flex;align-items:center;gap:10px}.brand img{border-radius:22%;display:block}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;row-gap:6px}header nav{flex-basis:100%;margin-top:0}.hbadge img{display:block;height:40px;width:auto}
